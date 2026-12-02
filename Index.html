@@ -90,9 +90,7 @@
   <!-- MAIN CONTAINER -->
   <main class="flex-1 max-w-7xl w-full mx-auto px-3 sm:px-4 py-5">
 
-    <!-- ===================================================================== -->
-    <!-- MENU 1: HOME DASHBOARD (PUBLIK & SETELAH LOGIN)                       -->
-    <!-- ===================================================================== -->
+    <!-- MENU 1: HOME DASHBOARD -->
     <section id="sec-home" class="menu-section space-y-5">
       <div class="bg-white rounded-2xl p-4 shadow-xs border border-slate-200 flex flex-wrap items-center justify-between gap-3">
         <div>
@@ -158,9 +156,7 @@
       </div>
     </section>
 
-    <!-- ===================================================================== -->
-    <!-- MENU 2: PRESENSI SISWA (MANUAL & SCAN QR)                             -->
-    <!-- ===================================================================== -->
+    <!-- MENU 2: PRESENSI SISWA -->
     <section id="sec-presensi" class="menu-section hidden space-y-4">
       <div class="bg-white rounded-2xl p-4 shadow-xs border border-slate-200 space-y-3">
         <div class="flex flex-wrap items-center justify-between gap-2">
@@ -183,13 +179,11 @@
           </div>
         </div>
 
-        <!-- INFO HARI LIBUR -->
         <div id="presensiHolidayAlert" class="hidden bg-rose-50 border border-rose-200 text-rose-800 px-3.5 py-2.5 rounded-xl text-xs font-semibold flex items-center gap-2">
           <i class="fas fa-exclamation-triangle text-rose-600"></i>
           <span id="presensiHolidayText">Hari Libur</span>
         </div>
 
-        <!-- SCANNER QR NISN -->
         <div class="flex flex-wrap items-center gap-2 pt-1">
           <button type="button" onclick="toggleQrScanner()" id="btnToggleQr" class="bg-slate-800 hover:bg-slate-700 text-white text-xs font-bold px-3.5 py-2 rounded-xl flex items-center gap-1.5">
             <i class="fas fa-qrcode"></i> Buka Kamera Scan QR NISN
@@ -204,7 +198,6 @@
         </div>
       </div>
 
-      <!-- DAFTAR SISWA PRESENSI -->
       <div id="presensiListContainer" class="space-y-2.5"></div>
 
       <div class="sticky bottom-3 z-20">
@@ -214,9 +207,7 @@
       </div>
     </section>
 
-    <!-- ===================================================================== -->
-    <!-- MENU 3: REKAP ABSENSI BULANAN (TANGGAL 1..31 + PDF)                   -->
-    <!-- ===================================================================== -->
+    <!-- MENU 3: REKAP ABSENSI BULANAN -->
     <section id="sec-rekap" class="menu-section hidden space-y-4">
       <div class="bg-white rounded-2xl p-4 shadow-xs border border-slate-200 space-y-3">
         <h2 class="text-base font-bold text-slate-800"><i class="fas fa-calendar-alt text-emerald-600 mr-1.5"></i> Rekapitulasi Kehadiran Bulanan (Tanggal 1 s.d. 31)</h2>
@@ -258,9 +249,7 @@
       </div>
     </section>
 
-    <!-- ===================================================================== -->
-    <!-- MENU 4: PENILAIAN SISWA (MULTI-SEMESTER & MASS INPUT)                 -->
-    <!-- ===================================================================== -->
+    <!-- MENU 4: PENILAIAN SISWA -->
     <section id="sec-nilai" class="menu-section hidden space-y-4">
       <div class="bg-white rounded-2xl p-4 shadow-xs border border-slate-200 space-y-3">
         <div class="flex flex-wrap items-center justify-between gap-2">
@@ -303,12 +292,9 @@
       </div>
     </section>
 
-    <!-- ===================================================================== -->
-    <!-- MENU 5: JURNAL HARIAN GURU (INPUT, RIWAYAT & PDF PERIODE)             -->
-    <!-- ===================================================================== -->
+    <!-- MENU 5: JURNAL HARIAN GURU -->
     <section id="sec-jurnal" class="menu-section hidden space-y-4">
       <div class="grid grid-cols-1 lg:grid-cols-2 gap-4">
-        <!-- FORM INPUT JURNAL -->
         <div class="bg-white rounded-2xl p-4 shadow-xs border border-slate-200 space-y-3">
           <h2 class="text-base font-bold text-slate-800"><i class="fas fa-pen-nib text-emerald-600 mr-1.5"></i> Input Jurnal Harian Mengajar</h2>
           <div class="grid grid-cols-2 gap-2.5">
@@ -353,7 +339,6 @@
           </button>
         </div>
 
-        <!-- UNDUH LAPORAN JURNAL PDF (MINGGUAN / BULANAN / SEMESTER) -->
         <div class="bg-white rounded-2xl p-4 shadow-xs border border-slate-200 space-y-3">
           <h2 class="text-base font-bold text-slate-800"><i class="fas fa-file-pdf text-rose-600 mr-1.5"></i> Unduh Laporan Jurnal Harian (PDF)</h2>
           <div>
@@ -422,16 +407,13 @@
         </div>
       </div>
 
-      <!-- RIWAYAT JURNAL -->
       <div class="bg-white rounded-2xl p-4 shadow-xs border border-slate-200">
         <h3 class="text-sm font-bold text-slate-700 mb-3">Riwayat Catatan Jurnal Mengajar</h3>
         <div id="jurnalHistoryList" class="space-y-2 text-xs text-slate-500">Memuat riwayat jurnal...</div>
       </div>
     </section>
 
-    <!-- ===================================================================== -->
-    <!-- MENU 6: UNDUH KARTU QR NISN SISWA                                     -->
-    <!-- ===================================================================== -->
+    <!-- MENU 6: UNDUH KARTU QR -->
     <section id="sec-qr" class="menu-section hidden space-y-4">
       <div class="bg-white rounded-2xl p-4 shadow-xs border border-slate-200 space-y-3">
         <h2 class="text-base font-bold text-slate-800"><i class="fas fa-qrcode text-emerald-600 mr-1.5"></i> Cetak & Unduh Kartu QR Presensi Siswa (NISN)</h2>
@@ -447,11 +429,8 @@
       </div>
     </section>
 
-    <!-- ===================================================================== -->
-    <!-- MENU 7: SETTING (GURU vs 7 SUB-MENU ADMIN)                            -->
-    <!-- ===================================================================== -->
+    <!-- MENU 7: SETTING -->
     <section id="sec-setting" class="menu-section hidden space-y-4">
-      <!-- PANEL KHUSUS ROLE GURU -->
       <div id="guruSettingPanel" class="hidden bg-white rounded-2xl p-5 shadow-xs border border-slate-200 max-w-lg mx-auto space-y-4">
         <h2 class="text-base font-bold text-slate-800"><i class="fas fa-user-cog text-emerald-600 mr-1.5"></i> Profil Guru & Ubah Password</h2>
         <div class="bg-emerald-50 p-3.5 rounded-xl border border-emerald-200 text-xs space-y-1">
@@ -468,7 +447,6 @@
         </div>
       </div>
 
-      <!-- PANEL KHUSUS ROLE ADMIN (7 SUB-MENU SETTING) -->
       <div id="adminSettingPanel" class="hidden space-y-4">
         <div class="bg-white rounded-2xl p-2 shadow-xs border border-slate-200 flex overflow-x-auto no-scrollbar gap-1.5">
           <button onclick="switchAdminSubMenu(1)" data-sub="1" class="admin-sub-btn px-3 py-2 rounded-xl text-xs font-bold whitespace-nowrap bg-emerald-700 text-white">1. Master Sekolah</button>
@@ -480,7 +458,6 @@
           <button onclick="switchAdminSubMenu(7)" data-sub="7" class="admin-sub-btn px-3 py-2 rounded-xl text-xs font-bold whitespace-nowrap bg-slate-100 text-slate-700">7. Kelola Google Drive</button>
         </div>
 
-        <!-- SUB-MENU 1: MASTER SEKOLAH -->
         <div id="adminSub-1" class="admin-sub-panel bg-white rounded-2xl p-4 shadow-xs border border-slate-200 space-y-3">
           <h3 class="text-sm font-bold text-slate-800">Identitas Sekolah & Pola Hari Kerja</h3>
           <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs">
@@ -505,7 +482,6 @@
           <button onclick="saveMasterSekolahForm()" class="bg-emerald-700 text-white text-xs font-bold px-5 py-2.5 rounded-xl">Simpan Master Sekolah</button>
         </div>
 
-        <!-- SUB-MENU 2: KELOLA KELAS -->
         <div id="adminSub-2" class="admin-sub-panel hidden bg-white rounded-2xl p-4 shadow-xs border border-slate-200 space-y-3">
           <h3 class="text-sm font-bold text-slate-800">Kelola Master Kelas (Sinkron Otomatis ke Seluruh Aplikasi)</h3>
           <div class="flex flex-wrap gap-2">
@@ -517,7 +493,6 @@
           <div id="adminKelasList" class="divide-y text-xs"></div>
         </div>
 
-        <!-- SUB-MENU 3: KELOLA GURU -->
         <div id="adminSub-3" class="admin-sub-panel hidden bg-white rounded-2xl p-4 shadow-xs border border-slate-200 space-y-4">
           <h3 class="text-sm font-bold text-slate-800">Kelola Akun Guru & Password Admin</h3>
           <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5 text-xs">
@@ -540,7 +515,6 @@
           </div>
         </div>
 
-        <!-- SUB-MENU 4: DATA SISWA -->
         <div id="adminSub-4" class="admin-sub-panel hidden bg-white rounded-2xl p-4 shadow-xs border border-slate-200 space-y-3">
           <h3 class="text-sm font-bold text-slate-800">Kelola Data Siswa (Proteksi NISN Berawalan '0')</h3>
           <div class="grid grid-cols-1 sm:grid-cols-4 gap-2 text-xs">
@@ -553,7 +527,6 @@
           <div id="adminSiswaTable" class="overflow-x-auto text-xs"></div>
         </div>
 
-        <!-- SUB-MENU 5: KALENDER PENDIDIKAN -->
         <div id="adminSub-5" class="admin-sub-panel hidden bg-white rounded-2xl p-4 shadow-xs border border-slate-200 space-y-3">
           <h3 class="text-sm font-bold text-slate-800">Kalender Pendidikan & Input Hari Libur</h3>
           <div class="grid grid-cols-1 sm:grid-cols-4 gap-2 text-xs">
@@ -573,7 +546,6 @@
           <div id="adminHolidayList" class="divide-y text-xs"></div>
         </div>
 
-        <!-- SUB-MENU 6: MAPEL, BOBOT & KKTP -->
         <div id="adminSub-6" class="admin-sub-panel hidden bg-white rounded-2xl p-4 shadow-xs border border-slate-200 space-y-4">
           <h3 class="text-sm font-bold text-slate-800">Pengaturan Mata Pelajaran, Bobot Nilai & KKTP</h3>
           <div class="grid grid-cols-2 sm:grid-cols-4 gap-2.5 text-xs">
@@ -593,7 +565,6 @@
           </div>
         </div>
 
-        <!-- SUB-MENU 7: KELOLA GOOGLE DRIVE -->
         <div id="adminSub-7" class="admin-sub-panel hidden bg-white rounded-2xl p-4 shadow-xs border border-slate-200 space-y-4">
           <h3 class="text-sm font-bold text-slate-800">Integrasi Database Google Sheets & Arsip Folder Google Drive</h3>
           <div class="space-y-3 text-xs">
@@ -631,9 +602,7 @@
     Azwa Tech - Solusi Komputer dan Jaringan - Digitalisasi Pembelajaran 2026
   </footer>
 
-  <!-- ===================================================================== -->
-  <!-- MODAL LOGIN                                                           -->
-  <!-- ===================================================================== -->
+  <!-- MODAL LOGIN -->
   <div id="loginModal" class="fixed inset-0 bg-slate-900/70 backdrop-blur-xs z-40 hidden items-center justify-center p-4">
     <div class="bg-white rounded-2xl max-w-sm w-full p-6 shadow-2xl space-y-4">
       <div class="flex items-center justify-between">
@@ -656,9 +625,7 @@
     </div>
   </div>
 
-  <!-- ===================================================================== -->
-  <!-- MODAL WAJIB GANTI PASSWORD AWAL (1234)                                -->
-  <!-- ===================================================================== -->
+  <!-- MODAL WAJIB GANTI PASSWORD AWAL (1234) -->
   <div id="forcePassModal" class="fixed inset-0 bg-slate-900/80 z-50 hidden items-center justify-center p-4">
     <div class="bg-white rounded-2xl max-w-sm w-full p-6 shadow-2xl space-y-4">
       <div class="text-amber-600 font-extrabold text-base flex items-center gap-2">
@@ -671,6 +638,55 @@
       </button>
     </div>
   </div>
+
+  <!-- BRIDGE PENGHUBUNG GITHUB PAGES KE GOOGLE APPS SCRIPT -->
+  <script>
+    const GAS_WEB_APP_URL = "https://script.google.com/macros/s/AKfycbzcU-MIaZIMg_E7mAPpv4blE6Mh_wkPQozLqa2AhvUPf6gB0hAVWUakZvnF1vRdPD3d/exec";
+
+    if (typeof window.google === "undefined" || !window.google.script) {
+      window.google = {
+        script: {
+          run: new Proxy({}, {
+            get(_, prop) {
+              function createRunner(successHandler, failureHandler) {
+                return new Proxy({}, {
+                  get(_, fnName) {
+                    if (fnName === "withSuccessHandler") {
+                      return (cb) => createRunner(cb, failureHandler);
+                    }
+                    if (fnName === "withFailureHandler") {
+                      return (cb) => createRunner(successHandler, cb);
+                    }
+                    return (...args) => {
+                      fetch(GAS_WEB_APP_URL, {
+                        method: "POST",
+                        headers: { "Content-Type": "text/plain;charset=utf-8" },
+                        body: JSON.stringify({ action: fnName, args: args })
+                      })
+                      .then(res => res.json())
+                      .then(data => {
+                        if (data && data.__error) {
+                          if (failureHandler) failureHandler(new Error(data.__error));
+                          else { hideLoading(); showToast("Error Server: " + data.__error, true); }
+                        } else {
+                          if (successHandler) successHandler(data);
+                        }
+                      })
+                      .catch(err => {
+                        if (failureHandler) failureHandler(err);
+                        else { hideLoading(); showToast("Gagal terhubung ke server: " + err.message, true); }
+                      });
+                    };
+                  }
+                });
+              }
+              return createRunner(null, null)[prop];
+            }
+          })
+        }
+      };
+    }
+  </script>
 
   <script>
     // =========================================================================
@@ -878,11 +894,6 @@
         .updateUserPassword(APP_STATE.user.idGuru, '1234', newP);
     }
 
-    /**
-     * URUTAN EKSEKUSI WAJIB SAAT LOGIN:
-     * 1. Isi seluruh dropdown kelas terlebih dahulu & pilih opsi kelas pertama
-     * 2. Baru panggil pemuat daftar siswa presensi & nilai
-     */
     function finalizeLoginSession() {
       const u = APP_STATE.user;
       document.getElementById('btnOpenLogin').classList.add('hidden');
@@ -893,7 +904,6 @@
       document.getElementById('hdrUserName').innerText = u.namaGuru;
       document.getElementById('hdrUserRole').innerText = u.role === 'ADMIN' ? 'ADMINISTRATOR' : 'GURU';
 
-      // Tentukan daftar kelas yang berhak diakses user
       let allowedClasses = APP_STATE.allClasses;
       if (u.role === 'GURU' && u.kelasDiampu) {
         const guruKelasNorm = u.kelasDiampu.split(',').map(x => normalizeClass(x)).filter(Boolean);
@@ -916,12 +926,10 @@
         }
       });
 
-      // Isi jurnalFilterKelas terpisah
       const jfKelas = document.getElementById('jurnalFilterKelas');
       jfKelas.innerHTML = '<option value="ALL">Semua Kelas</option>';
       allowedClasses.forEach(c => { jfKelas.innerHTML += `<option value="${c.nama}">${c.keterangan}</option>`; });
 
-      // Isi dropdown Mata Pelajaran
       ['nilaiMapel', 'jurnalMapel'].forEach(mId => {
         const el = document.getElementById(mId);
         el.innerHTML = '';
@@ -930,7 +938,6 @@
         });
       });
 
-      // Konfigurasi tampilan Admin vs Guru
       if (u.role === 'ADMIN') {
         document.getElementById('adminSettingPanel').classList.remove('hidden');
         document.getElementById('guruSettingPanel').classList.add('hidden');
@@ -948,7 +955,6 @@
         document.getElementById('profGuruMapelKelas').innerText = `${u.mapelDiampu || '-'} (Kelas ${u.kelasDiampu || '-'})`;
       }
 
-      // Setelah dropdown kelas terisi & terpilih, muat data presensi & nilai
       loadAttendanceList();
       loadGradesList();
       loadJournalHistory();
@@ -1013,7 +1019,6 @@
             holBox.classList.add('hidden');
           }
 
-          // Jika Admin, tampilkan info guru pemilik kelas
           const adminBox = document.getElementById('adminGuruOverrideBox');
           if (APP_STATE.user.role === 'ADMIN') {
             adminBox.classList.remove('hidden');
@@ -1225,7 +1230,7 @@
     }
 
     // =========================================================================
-    // MENU NILAI (MULTI-SEMESTER & PERHITUNGAN REALTIME)
+    // MENU NILAI
     // =========================================================================
     function loadGradesList() {
       if (!APP_STATE.user) return;
@@ -1338,7 +1343,7 @@
     }
 
     // =========================================================================
-    // JURNAL HARIAN GURU & EXPORT PDF PERIODE
+    // JURNAL HARIAN GURU
     // =========================================================================
     function toggleJurnalPeriodInputs() {
       const mode = document.getElementById('jurnalPdfPeriode').value;
@@ -1476,7 +1481,7 @@
     }
 
     // =========================================================================
-    // SETTING ADMIN (7 SUB-MENU) & SETTING GURU
+    // SETTING ADMIN & GURU
     // =========================================================================
     function switchAdminSubMenu(num) {
       document.querySelectorAll('.admin-sub-panel').forEach(p => p.classList.add('hidden'));
